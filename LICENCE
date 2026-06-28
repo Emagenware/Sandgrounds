@@ -1,0 +1,476 @@
+# Emagen Public Licence (EMPL)
+
+Version 1.0 Draft 1
+
+Copyright (c) 2026 Emagen.
+
+Permission to copy and distribute verbatim copies of this license document is granted, provided that this notice is preserved.
+
+---
+
+## PREAMBLE
+
+The Emagen Public Licence ("EMPL") is a source-available software license intended to encourage collaborative software development while preserving the rights of the Original Maintainer.
+
+EMPL grants the public the right to access, study, modify, improve, and contribute to software released under this License while reserving ownership of the Original Work, official branding, and stewardship of the Project to the Original Maintainer.
+
+This License is not intended to qualify as an open source license under the Open Source Definition published by the Open Source Initiative. Instead, it is intended to provide broad development freedoms while preserving the long-term identity, ownership, and commercial interests of the Project.
+
+By exercising any rights granted under this License, you agree to all terms and conditions contained herein.
+
+---
+
+# SECTION 1 — DEFINITIONS
+
+For the purposes of this License, the following terms shall have the meanings set forth below.
+
+## 1.1 Original Maintainer
+
+"Original Maintainer" means the individual, organization, or legal entity that first publishes the Project under this License and holds copyright in the Original Work.
+
+The Original Maintainer shall retain all rights not expressly granted by this License.
+
+---
+
+## 1.2 Project
+
+"Project" means the complete body of work distributed under this License, including but not limited to:
+
+* Source code
+* Object code
+* Build scripts
+* Documentation
+* Configuration files
+* Artwork
+* Audio
+* Models
+* Textures
+* Fonts
+* Images
+* Icons
+* Website content
+* Examples
+* Tests
+* Supporting files
+* Future revisions released by the Original Maintainer
+
+---
+
+## 1.3 Original Work
+
+"Original Work" means every portion of the Project authored by the Original Maintainer before acceptance of third-party Contributions.
+
+---
+
+## 1.4 Contributor
+
+"Contributor" means any individual or organization that intentionally submits code, documentation, artwork, translations, or other material for inclusion within the Project.
+
+---
+
+## 1.5 Contribution
+
+"Contribution" means any modification, patch, pull request, issue attachment, documentation, artwork, translation, script, asset, or other material intentionally submitted for inclusion in the Project.
+
+Contributions do not include private modifications that are never distributed or submitted.
+
+---
+
+## 1.6 Fork
+
+"Fork" means any modified or unmodified copy of the Project distributed independently from the Original Maintainer.
+
+---
+
+## 1.7 Official Project
+
+The "Official Project" means only those releases published or expressly authorized by the Original Maintainer.
+
+No Fork or derivative work shall represent itself as the Official Project unless expressly authorized in writing.
+
+---
+
+## 1.8 Branding
+
+"Branding" includes, but is not limited to:
+
+* Project names
+* Product names
+* Logos
+* Icons
+* Trademarks
+* Service marks
+* Domain names
+* Trade dress
+* Mascots
+* Visual identity
+* Official artwork
+* Marketing materials
+
+Branding is separate from copyright and is not licensed except where explicitly stated.
+
+---
+
+## 1.9 Derivative Work
+
+A "Derivative Work" means any work based upon, adapted from, modified from, translated from, or incorporating any portion of the Project.
+
+---
+
+## 1.10 Distribution
+
+"Distribution" means making the Project or any Derivative Work available to another party by any means, including but not limited to:
+
+* Download
+* Source repositories
+* Package managers
+* Physical media
+* Network services
+* Cloud hosting
+* Embedded devices
+* Software bundles
+
+---
+
+## 1.11 Commercial Use
+
+"Commercial Use" means any activity intended to generate direct or indirect financial benefit, including but not limited to:
+
+* Sale of software
+* Paid subscriptions
+* Advertising revenue
+* Enterprise licensing
+* Paid hosting
+* Donations directly tied to distribution
+* Bundled commercial products
+* Paid support services
+
+Commercial Use does not include ordinary use of software within a commercial organization unless that use itself involves redistribution or monetization of the Project.
+
+---
+
+## 1.12 You
+
+"You" means any individual, organization, company, government entity, educational institution, or other legal person exercising rights granted by this License.
+
+---
+
+## 1.13 License
+
+"License" means this Emagen Public Licence in its entirety.
+
+---
+
+# SECTION 2 — ACCEPTANCE
+
+By copying, modifying, distributing, submitting Contributions to, or otherwise exercising any right granted under this License, You acknowledge that You have read, understood, and agree to be bound by every provision of this License.
+
+If You do not agree to these terms, You may not exercise any rights granted herein.
+
+# SECTION 3 — GRANT OF LICENSE
+
+## 3.1 License Grant
+
+Subject to the terms and conditions of this License, the Original Maintainer grants You a worldwide, non-exclusive, non-transferable, revocable license to exercise the rights expressly granted herein.
+
+No rights are granted by implication. All rights not expressly granted remain reserved by the Original Maintainer.
+
+---
+
+## 3.2 Source Availability
+
+The Project shall be made available in human-readable source code form.
+
+You may obtain, inspect, study, and compile the source code for any lawful purpose permitted by this License.
+
+Availability of source code does not transfer ownership of the Project.
+
+---
+
+## 3.3 Personal Use
+
+You may use the Project for personal, educational, research, governmental, or internal business purposes without limitation, provided that such use complies with this License.
+
+---
+
+## 3.4 Modification
+
+You may modify any portion of the Project for Your own use.
+
+You may maintain private modifications without any obligation to publish or distribute them.
+
+---
+
+## 3.5 Forking
+
+You may create Forks of the Project.
+
+Forks may include modifications, additional features, bug fixes, performance improvements, documentation, translations, or other lawful changes.
+
+Forks must comply with every applicable provision of this License.
+
+---
+
+## 3.6 Distribution
+
+You may distribute:
+
+* the Original Project,
+* modified versions,
+* Forks,
+* patches,
+* source code,
+* compiled binaries,
+
+provided that:
+
+(a) this License accompanies the distribution;
+
+(b) all copyright notices remain intact;
+
+(c) all attribution notices remain intact;
+
+(d) You clearly identify modifications You have made;
+
+(e) You do not imply endorsement by the Original Maintainer.
+
+---
+
+## 3.7 Attribution
+
+Any public distribution of the Project or a Fork shall provide reasonable attribution to the Original Maintainer.
+
+Such attribution shall remain visible within documentation, license files, or another customary location appropriate for the medium.
+
+---
+
+# SECTION 4 — OWNERSHIP
+
+## 4.1 Ownership of the Original Work
+
+The Original Maintainer retains sole ownership of all copyright, intellectual property rights, and other proprietary rights in the Original Work.
+
+Nothing in this License shall be interpreted as assigning ownership of the Original Work to any other party.
+
+---
+
+## 4.2 Ownership of Contributions
+
+Each Contributor retains ownership of the original portions of their Contributions.
+
+Submitting a Contribution does not transfer copyright ownership to the Original Maintainer.
+
+---
+
+## 4.3 Contributor License Grant
+
+By intentionally submitting a Contribution for inclusion within the Project, the Contributor grants the Original Maintainer a perpetual, worldwide, irrevocable, royalty-free, sublicensable, transferable license to:
+
+* use;
+* reproduce;
+* modify;
+* merge;
+* publish;
+* distribute;
+* sublicense;
+* commercially exploit;
+* relicense;
+* incorporate into proprietary editions;
+
+the Contribution as part of the Project or any successor Project.
+
+No additional compensation shall be owed to Contributors unless separately agreed in writing.
+
+---
+
+## 4.4 Maintainer Rights
+
+The Original Maintainer may, at their sole discretion:
+
+* publish commercial editions;
+* publish proprietary editions;
+* dual-license future releases;
+* sell licenses;
+* sublicense the Project;
+* discontinue development;
+* reject Contributions;
+* remove Contributions;
+* replace Contributions;
+* rewrite Contributions;
+* change Project direction.
+
+Nothing in this License obligates the Original Maintainer to accept or maintain any Contribution.
+
+---
+
+# SECTION 5 — COMMERCIAL RIGHTS
+
+## 5.1 Rights Reserved
+
+The Original Maintainer reserves unrestricted rights to monetize the Project.
+
+These rights include, but are not limited to:
+
+* software sales;
+* enterprise licensing;
+* paid support;
+* hosted services;
+* subscriptions;
+* consulting;
+* merchandise;
+* sponsorships;
+* commercial partnerships;
+* paid updates;
+* premium editions.
+
+---
+
+## 5.2 Third-Party Commercial Distribution
+
+Except where expressly authorized in writing by the Original Maintainer, You may not sell, sublicense, commercially host, or commercially redistribute the Project or any substantially similar Derivative Work.
+
+Nothing in this Section prohibits ordinary use of the Project within a commercial organization.
+
+---
+
+## 5.3 Separate Commercial Agreements
+
+Nothing in this License limits the ability of the Original Maintainer to enter into separate commercial agreements granting additional rights to specific individuals or organizations.
+
+Any such agreement shall supersede this License only with respect to the parties to that agreement.
+
+# SECTION 6 — TRADEMARKS AND BRANDING
+
+## 6.1 Reservation of Trademark Rights
+
+This License does not grant any right, title, or interest in the trademarks, service marks, trade names, logos, icons, mascots, domain names, trade dress, or other branding associated with the Project.
+
+All trademark rights remain exclusively vested in the Original Maintainer or their designated owner.
+
+---
+
+## 6.2 Official Branding
+
+Only the Original Maintainer may designate a release, build, distribution, service, website, or publication as the "Official" Project.
+
+No person or organization may represent a Fork or Derivative Work as an official release unless expressly authorized in writing by the Original Maintainer.
+
+---
+
+## 6.3 Naming of Forks
+
+Forks and Derivative Works must adopt names that reasonably distinguish them from the Official Project.
+
+A Fork shall not:
+
+* imply endorsement by the Original Maintainer;
+* impersonate the Official Project;
+* use confusingly similar branding;
+* use protected trademarks except where permitted by applicable law or with written authorization.
+
+Nothing in this Section prevents truthful statements describing the origin of a Fork.
+
+---
+
+## 6.4 Attribution
+
+Reasonable attribution to the Original Maintainer shall be preserved in all public distributions of the Project or Derivative Works.
+
+Attribution shall not imply endorsement.
+
+---
+
+# SECTION 7 — CONTRIBUTIONS
+
+## 7.1 Voluntary Submission
+
+All Contributions submitted to the Project are voluntary.
+
+The Original Maintainer is under no obligation to review, accept, merge, publish, or retain any Contribution.
+
+---
+
+## 7.2 Right to Remove Contributions
+
+The Original Maintainer may remove, replace, rewrite, modify, or discontinue use of any Contribution at any time.
+
+Removal of a Contribution from the Project does not affect ownership of that Contribution.
+
+---
+
+## 7.3 Contributor Representations
+
+By submitting a Contribution, the Contributor represents that:
+
+(a) they have the legal authority to submit the Contribution;
+
+(b) the Contribution does not knowingly infringe the intellectual property rights of another party;
+
+(c) the Contribution may lawfully be licensed under the terms of this License.
+
+---
+
+# SECTION 8 — TERMINATION
+
+## 8.1 Automatic Termination
+
+Any rights granted under this License automatically terminate if You materially violate any provision of this License.
+
+Upon termination, You shall immediately cease exercising rights granted under this License.
+
+---
+
+## 8.2 Effect of Termination
+
+Termination does not affect:
+
+* ownership of copyrights;
+* ownership of trademarks;
+* warranty disclaimers;
+* limitation of liability;
+* provisions intended by their nature to survive termination.
+
+---
+
+## 8.3 Reinstatement
+
+The Original Maintainer may, but is not required to, restore rights previously terminated under this License.
+
+Reinstatement may be granted under conditions determined solely by the Original Maintainer.
+
+---
+
+# SECTION 9 — NO ASSIGNMENT OF OWNERSHIP
+
+Nothing in this License shall be interpreted as transferring ownership of:
+
+* the Original Work;
+* copyrights;
+* patents;
+* trademarks;
+* goodwill;
+* branding;
+* domain names;
+* business interests;
+
+from the Original Maintainer to any other person.
+
+Except for the permissions expressly granted by this License, all rights remain reserved.
+
+---
+
+# SECTION 10 — PATENTS
+
+To the extent the Original Maintainer owns or controls patent rights necessarily infringed by exercising the permissions granted under this License, the Original Maintainer grants You a non-exclusive, revocable license to practice those patent claims solely as required to exercise the rights granted under this License.
+
+This patent license automatically terminates upon termination of this License.
+
+Nothing in this Section grants any patent rights unrelated to the Project.
+
+---
+
+# SECTION 11 — COMPLIANCE
+
+You shall comply with all applicable laws and regulations governing Your use, modification, and distribution of the Project.
+
+Nothing in this License authorizes conduct prohibited by applicable law.
